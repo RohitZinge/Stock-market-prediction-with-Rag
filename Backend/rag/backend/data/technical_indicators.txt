@@ -1,0 +1,46 @@
+TECHNICAL INDICATORS FOR STOCK TRADING
+
+=== Moving Average ===
+A moving average smooths out price data over time.
+It helps identify trends in stock prices.
+
+Simple Moving Average (SMA): Average of prices over a period.
+Example: 50-day SMA = Average of last 50 days' closing prices.
+
+Exponential Moving Average (EMA): Gives more weight to recent prices.
+EMA reacts faster to price changes than SMA.
+
+=== Relative Strength Index (RSI) ===
+RSI measures the magnitude of recent price changes.
+RSI is calculated on a scale of 0 to 100.
+RSI > 70 indicates the stock may be overbought.
+RSI < 30 indicates the stock may be oversold.
+
+=== MACD (Moving Average Convergence Divergence) ===
+MACD is a trend-following momentum indicator.
+MACD uses two moving averages: 12-day EMA and 26-day EMA.
+MACD Line = 12-day EMA - 26-day EMA
+Signal Line = 9-day EMA of MACD Line
+
+When MACD crosses above the signal line, it's a bullish signal.
+When MACD crosses below the signal line, it's a bearish signal.
+
+=== Bollinger Bands ===
+Bollinger Bands consists of three lines:
+1. Middle Band: 20-day Simple Moving Average (SMA)
+2. Upper Band: SMA + (2 × Standard Deviation)
+3. Lower Band: SMA - (2 × Standard Deviation)
+
+When price touches the upper band, stock may be overbought.
+When price touches the lower band, stock may be oversold.
+
+=== Volume ===
+Volume is the number of shares traded in a given period.
+High volume indicates strong interest in the stock.
+Low volume indicates weak interest.
+
+=== Support and Resistance ===
+Support: Price level where a stock tends to stop falling.
+Resistance: Price level where a stock tends to stop rising.
+Break above resistance: Bullish signal.
+Break below support: Bearish signal.

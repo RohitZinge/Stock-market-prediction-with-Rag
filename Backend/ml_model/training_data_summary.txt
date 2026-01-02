@@ -1,0 +1,75 @@
+
+================================================================================
+📊 MODEL TRAINING DATA INFORMATION
+================================================================================
+
+✅ Model Information:
+   Model Type: XGBClassifier
+   Number of Features: 16
+   Number of Trees: 100
+   Max Depth: 6
+   Learning Rate: 0.1
+
+--------------------------------------------------------------------------------
+📈 Training Data Details:
+--------------------------------------------------------------------------------
+
+   Training Period:
+   • Start Date: 2023-12-23
+   • End Date: 2025-12-22
+   • Duration: 2 years (730 days)
+
+   Downloading AAPL data for the training period...
+   ✅ Downloaded 499 trading days
+   ✅ After feature engineering: 479 samples
+   ✅ Training/Testing split: 80% train (383), 20% test (95)
+
+   💰 Price Statistics (Training Period):
+   • Opening Price (First): $191.80
+   • Closing Price (Last): $273.67
+   • Minimum Price: $163.66
+   • Maximum Price: $286.19
+   • Average Price: $217.78
+   • Price Range: $122.53
+   • Average Daily Return: 0.087%
+   • Volatility (Std Dev): 1.613%
+
+   📊 Volume Statistics (Training Period):
+   • Average Daily Volume: 55,931,372
+   • Min Daily Volume: 20,135,600
+   • Max Daily Volume: 318,679,900
+
+   🎯 Target Variable (5-Day Price Prediction):
+   • Days when price went UP in 5 days: 262 (54.7%)
+   • Days when price went DOWN in 5 days: 217 (45.3%)
+
+   🔧 Features Used for Training (16 features):
+    1. Open                 | Latest:     272.1500 | Mean:     218.8796 | Std:      28.3809
+    2. High                 | Latest:     274.6000 | Mean:     221.2256 | Std:      28.5166
+    3. Low                  | Latest:     269.9000 | Mean:     216.7652 | Std:      28.2041
+    4. Close                | Latest:     273.6700 | Mean:     219.0891 | Std:      28.4423
+    5. Volume               | Latest: 144599200.0000 | Mean: 56005060.1253 | Std: 27627168.2917
+    6. Returns              | Latest:       0.0054 | Mean:       0.0009 | Std:       0.0178
+    7. MA_5                 | Latest:     273.2840 | Mean:     218.7531 | Std:      28.0635
+    8. MA_20                | Latest:     277.5140 | Mean:     217.3054 | Std:      26.7633
+    9. Volatility           | Latest:       0.0094 | Mean:       0.0161 | Std:       0.0080
+   10. Volume_MA            | Latest: 48539960.0000 | Mean: 56077691.3466 | Std: 10355624.0577
+   11. Volume_Ratio         | Latest:       2.9790 | Mean:       1.0070 | Std:       0.4460
+   12. High_Low_Pct         | Latest:       1.7414 | Mean:       2.0809 | Std:       1.3900
+   13. Close_Open_Pct       | Latest:       0.5585 | Mean:       0.1042 | Std:       1.5206
+   14. Close_Lag_1          | Latest:     272.1900 | Mean:     218.9200 | Std:      28.3577
+   15. Close_Lag_2          | Latest:     271.8400 | Mean:     218.7554 | Std:      28.2766
+   16. Close_Lag_3          | Latest:     274.6100 | Mean:     218.5889 | Std:      28.1980
+
+   📈 Model Performance on This Data:
+   • Training Accuracy: 100.00%
+   • Testing Accuracy: 76.04%
+   • Note: 76% means the model correctly predicts price direction 76% of the time on unseen data
+
+   ⏰ Training Details:
+   • Model trained on: 2025-12-22 17:33:14
+   • Training data: Real AAPL stock prices from Yahoo Finance
+   • Algorithm: XGBoost Classifier
+   • Task: Binary classification (Price UP or DOWN in 5 days)
+
+================================================================================

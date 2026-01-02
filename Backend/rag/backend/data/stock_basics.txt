@@ -1,0 +1,45 @@
+STOCK MARKET BASICS
+
+=== What is a Stock? ===
+A stock represents partial ownership in a company.
+When you buy a stock, you become a shareholder.
+Stocks are also called shares or equity.
+
+=== What is a Shareholder? ===
+A shareholder is a person who owns shares (stocks) in a company.
+Shareholders have partial ownership rights.
+Shareholders can receive dividends from company profits.
+
+=== Stock Exchange ===
+A stock exchange is a marketplace where stocks are bought and sold.
+
+NSE (National Stock Exchange) is India's primary stock exchange.
+NSE was established in 1992.
+NSE is the largest stock exchange in India by market capitalization.
+
+BSE (Bombay Stock Exchange) is the oldest stock exchange in Asia.
+BSE was established in 1875.
+BSE is the second largest stock exchange in India.
+
+=== Stock Split ===
+A stock split is when a company divides existing shares into multiple shares.
+Example: 1 share worth $100 becomes 2 shares worth $50 each.
+After a stock split, the total value remains the same.
+Stock splits make shares more affordable for retail investors.
+
+=== Dividends ===
+A dividend is earnings paid to shareholders by the company.
+Dividends are usually paid quarterly or annually.
+Not all companies pay dividends.
+Dividend yield = (Annual Dividend / Stock Price) × 100
+
+=== Market Capitalization ===
+Market cap is the total value of a company's outstanding shares.
+Market Cap = Stock Price × Total Shares Outstanding
+Companies are classified as:
+- Large Cap: Market cap > 10,000 Crore
+- Mid Cap: Market cap between 2,500 and 10,000 Crore
+- Small Cap: Market cap < 2,500 Crore
+
+
+

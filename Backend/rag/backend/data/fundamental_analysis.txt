@@ -1,0 +1,47 @@
+FUNDAMENTAL ANALYSIS OF STOCKS
+
+=== What is Fundamental Analysis? ===
+Fundamental analysis evaluates a company's financial health.
+It examines financial statements, earnings, and business model.
+Goal: Determine if a stock is undervalued or overvalued.
+
+=== Earnings Per Share (EPS) ===
+EPS = Net Income / Total Shares Outstanding
+EPS shows how much profit a company makes per share.
+Higher EPS is generally better.
+EPS Growth rate indicates if company is improving.
+
+=== Price-to-Earnings Ratio (P/E Ratio) ===
+P/E Ratio = Stock Price / Earnings Per Share
+P/E ratio shows how much investors pay per rupee of earnings.
+Low P/E: Stock may be undervalued.
+High P/E: Stock may be overvalued.
+
+=== Price-to-Book Ratio (P/B Ratio) ===
+P/B Ratio = Stock Price / Book Value Per Share
+Book Value = (Total Assets - Total Liabilities) / Total Shares
+Low P/B: Stock may be undervalued.
+High P/B: Stock may be overvalued.
+
+=== Return on Equity (ROE) ===
+ROE = Net Income / Shareholders' Equity
+ROE shows how efficiently a company generates profits from equity.
+Higher ROE is generally better.
+ROE > 15% is considered good.
+
+=== Debt-to-Equity Ratio ===
+D/E Ratio = Total Debt / Total Equity
+This shows how much a company relies on debt financing.
+Lower D/E ratio is generally better (less financial risk).
+High D/E ratio indicates higher risk.
+
+=== Free Cash Flow (FCF) ===
+FCF = Operating Cash Flow - Capital Expenditure
+FCF shows cash available after investments.
+Positive FCF indicates company can pay dividends and reduce debt.
+Negative FCF indicates company may need external funding.
+
+=== Revenue Growth ===
+Revenue Growth = (Current Year Revenue - Previous Year Revenue) / Previous Year Revenue × 100
+Consistent revenue growth indicates strong business.
+Declining revenue is a warning sign.

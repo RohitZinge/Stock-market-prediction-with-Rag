@@ -1,0 +1,18 @@
+Training Summary - 2025-12-30 11:20:23
+======================================================================
+
+AAPL: SUCCESS
+  MAE: $25.03, RMSE: $28.10, MAPE: 9.39%
+
+GOOGL: SUCCESS
+  MAE: $83.07, RMSE: $90.41, MAPE: 29.67%
+
+MSFT: SUCCESS
+  MAE: $10.61, RMSE: $13.72, MAPE: 2.14%
+
+TSLA: SUCCESS
+  MAE: $55.42, RMSE: $66.45, MAPE: 12.62%
+
+RELIANCE.NS: SUCCESS
+  MAE: $46.79, RMSE: $55.20, MAPE: 3.16%
+
