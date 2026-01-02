@@ -20,7 +20,7 @@ DATA_FOLDER = "./data"
 
 # RAG Configuration
 TOP_K_RETRIEVAL = 3  # Number of chunks to retrieve
-GOOGLE_API_KEY = "AIzaSyBSWMsL-at-h9JSFXkSdbS3mgIMsOCiCuQ"
+GOOGLE_API_KEY = Your API KEY
   # Replace with your Gemini API key
 
 # System Prompt
